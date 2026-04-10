@@ -1,0 +1,19 @@
+from flask import Flask, request, jsonify
+import pickle
+
+app = Flask(__name__)
+
+model = pickle.load(open("model.pkl", "rb"))
+vectorizer = pickle.load(open("vectorizer.pkl", "rb"))
+
+@app.route("/predict", methods=["POST"])
+def predict():
+    message = request.json.get("message", "")
+    pred = model.predict(vectorizer.transform([message]))[0]
+
+    return jsonify({
+        "message": message,
+        "result": "Spam" if pred == "spam" else "Not Spam"
+    })
+
+app.run(debug=True)

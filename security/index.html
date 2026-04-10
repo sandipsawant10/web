@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Security Check</title>
+  </head>
+  <body>
+    <h2>Security Check</h2>
+
+    <input type="text" id="userInput" placeholder="Enter text" />
+    <button id="searchbtn">Check</button>
+
+    <p id="results"></p>
+
+    <script>
+      const inputElement = document.getElementById("userInput");
+      const button = document.getElementById("searchbtn");
+      const resultElement = document.getElementById("results");
+
+      button.addEventListener("click", async () => {
+        const response = await fetch("/check", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ text: inputElement.value }),
+        });
+
+        const data = await response.json();
+        resultElement.innerHTML = `<strong>${data.status}</strong>`;
+      });
+    </script>
+  </body>
+</html>

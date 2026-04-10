@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Sentiment Analysis</title>
+  </head>
+  <body>
+    <h2>Real-Time Sentiment Analysis</h2>
+
+    <input id="inputText" placeholder="Type a comment..." />
+    <p id="result"></p>
+
+    <script>
+      const input = document.getElementById("inputText");
+      const result = document.getElementById("result");
+
+      input.addEventListener("input", async () => {
+        const response = await fetch("/analyze", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ text: input.value }),
+        });
+
+        const data = await response.json();
+
+        result.innerText = `Sentiment: ${data.sentiment} (Score: ${data.score})`;
+      });
+    </script>
+  </body>
+</html>

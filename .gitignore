@@ -1,0 +1,38 @@
+p.html
+p.js
+p.jsx
+p.py
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+
+# Build/output
+dist/
+build/
+coverage/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Keep these project folders ignored
+5/
+3/
+2/
+
+# Secrets
+4/service-account.json

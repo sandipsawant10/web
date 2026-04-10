@@ -1,0 +1,140 @@
+spam	Win a free iPhone now
+ham	Hey how are you
+spam	Claim your prize now
+ham	Let's meet tomorrow
+spam	You have won cash reward
+ham	Call me when free
+spam	Click here to earn money
+ham	Did you complete homework
+spam	Limited offer act now
+ham	See you in class
+spam	Get free recharge today
+ham	Where are you now
+spam	Exclusive deal just for you
+ham	Let's go for lunch
+spam	Win big rewards instantly
+ham	Meeting at 5 pm
+spam	Congratulations you won
+ham	Don't forget notes
+spam	Claim your free voucher
+ham	Are you coming today
+spam	Win money now
+ham	Hey what's up
+spam	Free gift waiting for you
+ham	Let's study together
+spam	Click now to claim reward
+ham	Call me later
+spam	Urgent offer don't miss
+ham	Did you eat lunch
+spam	Get rich quick scheme
+ham	See you tomorrow
+spam	You are selected winner
+ham	Bring your book
+spam	Free coupons available
+ham	Let's play cricket
+spam	Earn money from home
+ham	What are you doing
+spam	Claim bonus instantly
+ham	Meet me at library
+spam	Lucky draw winner
+ham	Assignment deadline today
+spam	Get free access now
+ham	Check your email
+spam	Win exciting prizes
+ham	Let's go shopping
+spam	Click link to win
+ham	Where should we meet
+spam	Claim your jackpot
+ham	Don't be late
+spam	Special discount offer
+ham	Call me tonight
+spam	Get instant cashback
+ham	How was your day
+spam	Free tickets available
+ham	Let's watch movie
+spam	Win lottery today
+ham	Good morning
+spam	Click to get reward
+ham	Good night
+spam	Bonus waiting for you
+ham	See you later
+spam	Get free trial now
+ham	Let's go out
+spam	Earn extra income
+ham	What time meeting
+spam	Claim your bonus
+ham	Have you eaten
+spam	Limited deal hurry
+ham	Let's meet soon
+spam	Free recharge now
+ham	Call me back
+spam	Win huge prizes
+ham	Where are you
+spam	Click for offer
+ham	Busy right now
+spam	You won free gift
+ham	Talk later
+spam	Get reward instantly
+ham	Reach home safe
+spam	Exclusive bonus today
+ham	Study well
+spam	Claim cash now
+ham	Good luck exam
+spam	Free deal today
+ham	See you soon
+spam	Click here now
+ham	Where are you going
+spam	Win free cash
+ham	Let's discuss project
+spam	Get bonus reward
+ham	Call me urgent
+spam	Claim offer today
+ham	Don't forget meeting
+spam	Win big today
+ham	Let's start work
+spam	Free gift now
+ham	Are you ready
+spam	Earn money now
+ham	Let's meet evening
+spam	Claim reward now
+ham	Call me tomorrow
+spam	Win prize today
+ham	See you at college
+spam	Get cashback now
+ham	Let's study now
+spam	Click now offer
+ham	Where is class
+spam	Free prize today
+ham	Bring notebook
+spam	Claim bonus now
+ham	Have a nice day
+spam	Win money fast
+ham	Call me soon
+spam	Free reward now
+ham	Let's go home
+spam	Get free gift
+ham	What time class
+spam	Click to win
+ham	See you later
+spam	Claim now
+ham	Are you free
+spam	Win big prize
+ham	Call me after class
+spam	Free deal now
+ham	Let's go gym
+spam	Get money now
+ham	Where are friends
+spam	Claim reward fast
+ham	Meet me outside
+spam	Win cash now
+ham	Let's eat
+spam	Free bonus now
+ham	Call me later
+spam	Get rich now
+ham	Where is teacher
+spam	Claim today
+ham	Let's meet weekend
+spam	Win today
+ham	Call me now
+spam	Free cash now
+ham	Where are you now

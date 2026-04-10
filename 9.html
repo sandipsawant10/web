@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Speech App</title>
+  </head>
+  <body>
+    <h2>Speech-to-Text & Text-to-Speech</h2>
+
+    <button onclick="startSpeechToText()">🎤 Speak</button>
+    <p id="outputText"></p>
+
+    <input id="textInput" placeholder="Enter text to speak" />
+    <button onclick="startTextToSpeech()">🔊 Speak Text</button>
+
+    <script>
+      // Speech-to-Text
+      function startSpeechToText() {
+        const recognition = new (
+          window.SpeechRecognition || window.webkitSpeechRecognition
+        )();
+
+        recognition.lang = "en-US";
+
+        recognition.onresult = function (event) {
+          const transcript = event.results[0][0].transcript;
+          document.getElementById("outputText").innerText = transcript;
+        };
+
+        recognition.start();
+      }
+
+      // Text-to-Speech
+      function startTextToSpeech() {
+        const text = document.getElementById("textInput").value;
+
+        const speech = new SpeechSynthesisUtterance(text);
+        speech.lang = "en-US";
+
+        window.speechSynthesis.speak(speech);
+      }
+    </script>
+  </body>
+</html>

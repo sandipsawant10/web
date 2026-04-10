@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Search</h2>
+
+<input id="queryInput" placeholder="Search" />
+<button id="searchButton">Search</button>
+
+<ul id="resultList"></ul>
+
+<script>
+const queryInputElement = document.getElementById("queryInput");
+const searchButtonElement = document.getElementById("searchButton");
+const resultListElement = document.getElementById("resultList");
+
+// Add click event
+searchButtonElement.addEventListener("click", handleSearch);
+
+// Search function
+async function handleSearch() {
+  const queryText = queryInputElement.value;
+
+  if (!queryText) return;
+
+  const response = await fetch("/search", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ query: queryText }),
+  });
+
+  const results = await response.json();
+
+  resultListElement.innerHTML = results
+    .map(product => `<li>${product}</li>`)
+    .join("");
+}
+</script>
+
+</body>
+</html>

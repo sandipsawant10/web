@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<ul id="list">
+  
+</ul>
+<ul id="rec"></ul>
+
+<script>
+const items = ["Laptop","Phone","Headphones","Shirt","Jeans","Jacket"];
+
+const listElement = document.getElementById("list");
+const recElement = document.getElementById("rec");
+
+// Render items
+items.forEach((itemName, index) => {
+  const listItem = document.createElement("li");
+
+  const button = document.createElement("button");
+  button.textContent = "View";
+
+  button.addEventListener("click", () => fetchRecommendations(index));
+
+  listItem.textContent = itemName + " ";
+  listItem.appendChild(button);
+
+  listElement.appendChild(listItem);
+});
+
+// Fetch recommendations
+async function fetchRecommendations(productIndex) {
+  const response = await fetch('/recommend', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ id: productIndex })
+  });
+
+  const recommendations = await response.json();
+
+  recElement.innerHTML = recommendations
+    .map(product => `<li>${product}</li>`)
+    .join("");
+}
+</script>
+
+</body>
+</html>
