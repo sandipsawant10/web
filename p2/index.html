@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Spam Detector</h2>
+
+<textarea id="message" rows="6" cols="40" placeholder="Type your message here"></textarea>
+<br>
+<button onclick="checkSpam()">Check</button>
+
+<ul id="result"></ul>
+
+<script>
+const resultElement = document.getElementById("result");
+
+async function checkSpam() {
+  const message = document.getElementById("message").value;
+
+  const response = await fetch('/predict', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ message: message })
+  });
+
+  const data = await response.json();
+
+  resultElement.innerHTML = `
+    <li><strong>Message:</strong> ${data.message}</li>
+    <li><strong>Result:</strong> ${data.result}</li>
+  `;
+}
+</script>
+
+</body>
+</html>

@@ -1,4 +1,4 @@
-spam	Win a free iPhone now
+spam  Win a free iPhone now
 ham	Hey how are you
 spam	Claim your prize now
 ham	Let's meet tomorrow
